@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8">
+    <title>
+    Midterm - Blog Layout
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    
+    <header class="navbar">
+        <div class="logo"> BLOG </div>
+        <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html"> About </a>
+                <a href="tips.html">Tips</a>
+                <a href="trends.html"> Trends </a>
+                <a href="contact.html" class="active"> Contact </a>
+        </nav>
+    </header>    
+ <main>
+    <section class="intro">
+        <div id="sidebar">
+            <h2>Creator of website </h2>
+            <img src = "Me.jpg" alt = "Creator image">
+        </div>
+
+         <div id="content">
+                <form class="contact-form" action="#" method="post" aria-label="Contact form">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <div class="actions">
+                        <button type="submit">Send message</button>
+                    </div>
+                </form>
+        </div>
+    </section>
+  </main>  
+    <footer class="footer">
+        <p>&copy; 2025 My Website || All rights reserved</p>
+    </footer>
+</body>
+</html>
