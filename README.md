@@ -1,4 +1,5 @@
 # midterm
+here the website - https://violpy.github.io/midterm/
 This website is blog. There are tips,trends, contact form and about website information,
 BlogWWW is a modern and elegant fashion-themed blog that combines style, creativity, and inspiration.
 It features a sleek layout with a fixed background image, a navigation bar, a sidebar with highlights, and a main content area that showcases trends, tips, and fashion insights.
